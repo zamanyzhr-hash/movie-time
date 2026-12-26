@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>سایت معرفی فیلم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Movie Time</h1>
+    <p>معرفی فیلم و سریال</p>
+</header>
+
+<div class="container">
+
+    <!-- فهرست سمت راست -->
+    <aside class="sidebar">
+        <h3>دسته‌بندی</h3>
+
+        <p onclick="filterMovies('all')">همه</p>
+
+        <h4>نوع</h4>
+        <p onclick="filterMovies('movies')">🎬 فیلم سینمایی</p>
+        <p onclick="filterMovies('series')">📺 سریال</p>
+
+        <h4>ژانر</h4>
+        <p onclick="filterMovies('action')">اکشن</p>
+        <p onclick="filterMovies('drama')">درام</p>
+        <p onclick="filterMovies('scifi')">علمی‌تخیلی</p>
+    </aside>
+
+    <main class="movies">
+
+        <div class="movie movies action scifi"
+		onclick="showMovie('Inception')">
+
+		    <img src="images/inception.jpg" alt="Inception">
+            <h2>Inception</h2>
+            <p>فیلم سینمایی | علمی‌تخیلی</p>
+			 <p class="description">
+        داستان یک دزد حرفه ای که توانایی ورود به رویاها را دارد
+    </p>
+        </div>
+
+        <div class="movie movies drama"
+		onclick="showMovie('Joker')">
+		<img src="images/joker.jpg" alt="Joker">
+            <h2>Joker</h2>
+            <p>فیلم سینمایی | درام </p>
+			<p class="description">
+			داستان یک دلقک سیرک و کمدین شکست خورده را روایت میکند
+			</p>
+        </div>
+
+        <div class="movie series drama"
+		onclick="showMovie('Breaking Bad')">
+		<img src="images/breaking.jpg" alt="Breaking Bad">
+            <h2>Breaking Bad</h2>
+            <p>سریال | درام</p>
+			<p class="description">
+			داستان زندگی یک معلم شیمی را روایت میکند
+			</p>
+        </div>
+
+        <div class="movie series action"
+		onclick="showMovie('Money Heist')">
+		<img src="images/money.jpg" alt="Money Heist">
+            <h2>Money Heist</h2>
+            <p>سریال | اکشن</p>
+			<p class="description">
+			داستان این سریال در مورد گروهی از سارقین است
+			</p>
+        </div>
+		
+		<div class="movie series drama scifi"
+		onclick="showMovie('Vampire Diaries')">
+		    <img src="images/vampire.jpg" alt="Vampire Diaries">
+            <h2>Vampire Diaries</h2>
+            <p>فیلم سینمایی | درام,علمی‌تخیلی</p>
+			 <p class="description">
+			 داستان دو برادر خون اشام که دارای زندگی جاودانه هستند
+    </p>
+        </div>
+
+        <div class="movie series horror zombie"
+		onclick="showMovie('the walking dead')">
+		    <img src="images/walking1.jpg" alt="the walking dead">
+            <h2>the walking dead</h2>
+            <p> سریال | ترسناک،زامبی محور</p>
+			 <p class="description">
+			 داستان رستاخیز زامبی ها و فرار بازمانده ها
+    </p>
+        </div>
+
+        <div class="movie series drama scifi"
+		onclick="showMovie('the 100')">
+		    <img src="images/100.jpg" alt="the 100">
+            <h2>the 100</h2>
+            <p> سریال | درام، علمی تخیلی</p>
+			 <p class="description">
+			 داستان بازگشت انسان ها به زمین پس از 97 سال
+    </p>
+        </div>
+
+        <div class="movie series horror scifi"
+		onclick="showMovie('from')">
+		    <img src="images/from.jpg" alt="from">
+            <h2>From</h2>
+            <p> سریال | ترسناک، علمی تخیلی</p>
+			 <p class="description">
+			 داستان شهری مرموز که هرکس وارد ان میشود نمیتواند برگدد
+    </p>
+        </div>
+
+        
+        <div class="movie series drama criminal"
+		onclick="showMovie('Peaky Blinders')">
+		    <img src="images/peaky.jpg" alt="Peaky Blinders">
+            <h2>Peaky Blinders</h2>
+            <p> سریال | درام،جنایی</p>
+			 <p class="description">
+			 داستان خانواده ای گنگستر
+    </p>
+        </div>
+
+         <div class="movie movies drama scifi"
+		onclick="showMovie('interstellar')">
+		    <img src="images/interstellar.jpg" alt="interstellar">
+            <h2>interstellar</h2>
+            <p> فیلم سینمایی | درام،علمی تخیلی،ماجرایی</p>
+			 <p class="description">
+			 داستان گروهی که به خاطر خشکسالی زمین به دنبال سیاره ای جدید میگردند
+    </p>
+        </div>
+
+         <div class="movie movies action scifi"
+		onclick="showMovie('Iron man')">
+		    <img src="images/iron.jpg" alt="Iron man">
+            <h2>Iron man</h2>
+            <p> فیلم سینمایی | اکشن ،علمی تخیلی</p>
+			 <p class="description">
+			 داستان داشنمدی که به اسارت گرفته میشود و او برای نجات خودش  لباسی خاص اختراع میکند
+    </p>
+        </div>
+
+
+         <div class="movie movies action criminal"
+		onclick="showMovie('John Wick')">
+		    <img src="images/john.jpg" alt="John Wick">
+            <h2>John Wick</h2>
+            <p> فیلم سینمایی | اکشن , جنایی</p>
+			 <p class="description">
+			 داستان ادم کشی که پس از سال ها به شغل خود بر می گردد
+    </p>
+        </div>
+
+   
+
+    </main>
+
+</div>
+
+<div id="movieModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">×</span>
+
+        <img id="modalImage">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalGenre"></p>
+
+        <p id="modalCountry"></p>
+		
+		<p id="modalYear"></p>
+
+        <p id="modalRate"></p>
+
+        <p id="modalActors"></p>
+
+        <p id="modalStory"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
